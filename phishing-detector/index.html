@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Detector - Protect Your Online Safety</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛡️ Phishing Detector</h1>
+            <p class="subtitle">Analyze URLs and emails to detect potential phishing threats</p>
+        </header>
+
+        <main>
+            <div class="detector-section">
+                <!-- URL Detector -->
+                <div class="card">
+                    <h2>URL Phishing Detector</h2>
+                    <div class="input-group">
+                        <input 
+                            type="text" 
+                            id="urlInput" 
+                            placeholder="Enter a URL (e.g., https://example.com)"
+                            class="input-field"
+                        >
+                        <button onclick="analyzeURL()" class="btn btn-primary">Analyze URL</button>
+                    </div>
+                    <div id="urlResult" class="result"></div>
+                </div>
+
+                <!-- Email Detector -->
+                <div class="card">
+                    <h2>Email Phishing Detector</h2>
+                    <div class="input-group">
+                        <input 
+                            type="email" 
+                            id="emailInput" 
+                            placeholder="Enter an email address"
+                            class="input-field"
+                        >
+                        <button onclick="analyzeEmail()" class="btn btn-primary">Analyze Email</button>
+                    </div>
+                    <div id="emailResult" class="result"></div>
+                </div>
+
+                <!-- Domain Reputation -->
+                <div class="card">
+                    <h2>Domain Reputation Check</h2>
+                    <div class="input-group">
+                        <input 
+                            type="text" 
+                            id="domainInput" 
+                            placeholder="Enter a domain (e.g., example.com)"
+                            class="input-field"
+                        >
+                        <button onclick="checkDomainReputation()" class="btn btn-primary">Check Domain</button>
+                    </div>
+                    <div id="domainResult" class="result"></div>
+                </div>
+            </div>
+
+            <!-- Info Section -->
+            <div class="info-section">
+                <h2>How to Spot Phishing</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>🔗 Suspicious URLs</h3>
+                        <ul>
+                            <li>Misspelled domain names</li>
+                            <li>Missing "https://" or lock icon</li>
+                            <li>Unusual subdomains</li>
+                            <li>URLs that don't match sender</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h3>📧 Email Red Flags</h3>
+                        <ul>
+                            <li>Generic greetings ("Dear User")</li>
+                            <li>Urgent action requests</li>
+                            <li>Suspicious attachments</li>
+                            <li>Requests for sensitive info</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h3>🔐 Domain Warnings</h3>
+                        <ul>
+                            <li>New or recently created domains</li>
+                            <li>Domains with hyphens (like amazon-login.com)</li>
+                            <li>Similar to popular brands</li>
+                            <li>Free hosting services</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Phishing Detector | Stay Safe Online</p>
+            <p class="disclaimer">This tool provides security analysis. Always verify suspicious links independently.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
